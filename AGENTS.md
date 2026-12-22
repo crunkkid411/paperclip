@@ -1,5 +1,7 @@
 # AGENTS.md
 
+**Temp folder rule (Jordan, 2026-12-22, every agent):** put every test or temporary file in a folder named `temp` or `test` in your own workspace, or in `C:\Users\only1\AppData\Local\Temp\claude\`, and delete it yourself before you finish; you may delete only what your own session made there (hooks block everything else), and never ask Jordan to delete, run or install anything.
+
 Guidance for human and AI contributors working in this repository.
 
 ## 1. Purpose
